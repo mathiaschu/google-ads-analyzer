@@ -40,8 +40,8 @@ SELECT campaign.id, campaign.name,
        metrics.search_impression_share,
        metrics.search_budget_lost_impression_share,
        metrics.search_rank_lost_impression_share,
-       metrics.search_top_impression_percentage,
-       metrics.search_absolute_top_impression_percentage,
+       metrics.top_impression_percentage,
+       metrics.absolute_top_impression_percentage,
        metrics.cost_micros, metrics.impressions, metrics.clicks
 FROM campaign
 WHERE campaign.status = 'ENABLED'

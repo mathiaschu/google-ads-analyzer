@@ -191,7 +191,7 @@ def test_connection(tokens, developer_token):
     """Quick test: list accessible customer accounts."""
     print("\nTesting connection to Google Ads API...")
     req = urllib.request.Request(
-        "https://googleads.googleapis.com/v18/customers:listAccessibleCustomers",
+        "https://googleads.googleapis.com/v26/customers:listAccessibleCustomers",
         headers={
             "Authorization": f"Bearer {tokens['access_token']}",
             "developer-token": developer_token,
